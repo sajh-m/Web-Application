@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+</head>
+<body>
+
+    <h1>User Registration</h1>
+
+    <form>
+        <fieldset>
+            <legend>Personal Details</legend>
+                First Name:<input type="text">
+                <br>Last Name:<input type="text">
+                <br>
+                Age:<input type="number">
+                <br>
+                Gender:
+                <select>
+                    <option value="Male" selected>Male</option>
+                    <option value="Female">Female</option>
+                </select>
+                <br>
+                Profile Picture:
+                <input type="file"style="display: none;">
+                <button type="button">Browse...</button>No file selected.
+        </fieldset>
+
+        <fieldset>
+            <legend>Account Details</legend>
+                Email:<input type="text" id="email" value="buzepi@mailinator.com">
+                <br>
+                Password:<input type="password" id="password" value="password123">
+                <br>
+                Role:
+                    <input type="radio"> Admin
+                    <input type="radio" checked> User
+        </fieldset>
+        
+            <input type="checkbox"checked>I agree to the terms and conditions
+            <br>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+    </form>
+<br>
+        &copy; 2024 My Todo List. All rights reserved.
+
+
+</body>
+</html>
